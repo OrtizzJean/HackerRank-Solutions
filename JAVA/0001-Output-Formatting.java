@@ -9,6 +9,7 @@
  * Complexidade: Tempo O(1) | Espaco O(1)
  */
 
+import java.io.IOException;
 import java.util.Scanner;
 
 public class Solution {
